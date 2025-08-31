@@ -1,0 +1,254 @@
+.coupons-container {
+  padding: 0;
+}
+
+.coupons-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.coupons-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.coupons-add-btn {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.15s ease;
+}
+
+.coupons-add-btn:hover {
+  background-color: #333333;
+}
+
+.coupons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.coupons-list {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.coupons-list-title {
+  background-color: #f8f8f8;
+  padding: 1rem 1.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.coupons-list-content {
+  padding: 1.5rem;
+}
+
+.coupons-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f8f8f8;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.coupons-item:last-child {
+  margin-bottom: 0;
+}
+
+.coupons-item-info h3 {
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.25rem;
+}
+
+.coupons-item-details {
+  font-size: 0.875rem;
+  color: #666666;
+}
+
+.coupons-item-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.coupons-edit-btn,
+.coupons-delete-btn {
+  padding: 0.375rem 0.75rem;
+  border: none;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.coupons-edit-btn {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.coupons-edit-btn:hover {
+  background-color: #333333;
+}
+
+.coupons-delete-btn {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.coupons-delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+.coupons-form {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.coupons-form-title {
+  background-color: #f8f8f8;
+  padding: 1rem 1.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.coupons-form-content {
+  padding: 1.5rem;
+}
+
+.coupons-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.coupons-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.coupons-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.coupons-label {
+  font-weight: 500;
+  color: #000000;
+}
+
+.coupons-input,
+.coupons-select,
+.coupons-textarea {
+  padding: 0.75rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 0.375rem;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 0.875rem;
+}
+
+.coupons-input::placeholder,
+.coupons-textarea::placeholder {
+  color: #999999;
+}
+
+.coupons-input:focus,
+.coupons-select:focus,
+.coupons-textarea:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.coupons-textarea {
+  resize: vertical;
+  min-height: 4rem;
+}
+
+.coupons-form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.coupons-save-btn,
+.coupons-cancel-btn {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.coupons-save-btn {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.coupons-save-btn:hover {
+  background-color: #333333;
+}
+
+.coupons-cancel-btn {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.coupons-cancel-btn:hover {
+  background-color: #e5e7eb;
+}
+
+@media (max-width: 1023px) {
+  .coupons-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .coupons-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .coupons-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+  
+  .coupons-item {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+  
+  .coupons-item-actions {
+    justify-content: stretch;
+  }
+}
