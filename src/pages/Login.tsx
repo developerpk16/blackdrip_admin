@@ -20,7 +20,6 @@ const Login: React.FC = () => {
     e.preventDefault();
     if (email && password) {
       login(email, password);
-      navigate('/dashboard');
     }
   };
 
